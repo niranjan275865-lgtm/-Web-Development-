@@ -1,0 +1,135 @@
+# **HTML Notes – Tables and Forms**
+
+## **1. HTML Tables**
+
+**Definition:** HTML tables are used to display data in rows and columns on a webpage.
+
+### **Important table tags**
+
+| Tag         | Use                        |
+| ----------- | -------------------------- |
+| `<table>`   | Creates a table            |
+| `<tr>`      | Creates a table row        |
+| `<th>`      | Creates a heading cell     |
+| `<td>`      | Creates a data cell        |
+| `<caption>` | Adds a table title         |
+| `<thead>`   | Groups the heading section |
+| `<tbody>`   | Groups the body section    |
+| `<tfoot>`   | Groups the footer section  |
+
+### **Example program**
+
+```
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Table</title>
+</head>
+<body>
+
+<h2>Student Details</h2>
+
+<table border="1">
+    <tr>
+        <th>Name</th>
+        <th>Age</th>
+        <th>Course</th>
+    </tr>
+
+    <tr>
+        <td>Niranjan</td>
+        <td>20</td>
+        <td>CSE</td>
+    </tr>
+
+    <tr>
+        <td>Rahul</td>
+        <td>21</td>
+        <td>ECE</td>
+    </tr>
+</table>
+
+</body>
+</html>
+```
+
+### **Output**
+
+| Name     | Age | Course |
+| -------- | --- | ------ |
+| Niranjan | 20  | CSE    |
+| Rahul    | 21  | ECE    |
+
+### **Table attributes**
+
+- `border` – Adds a border.
+- `colspan` – Combines multiple columns.
+- `rowspan` – Combines multiple rows.
+- `cellpadding` – Adds space inside cells.
+- `cellspacing` – Adds space between cells.
+
+## **2. HTML Forms**
+
+**Definition:** HTML forms are used to collect information from users through input fields and other controls.
+
+### **Important form tags**
+
+| Tag          | Use                           |
+| ------------ | ----------------------------- |
+| `<form>`     | Creates a form                |
+| `<input>`    | Creates an input field        |
+| `<label>`    | Adds a label                  |
+| `<textarea>` | Creates a multi-line text box |
+| `<select>`   | Creates a dropdown list       |
+| `<option>`   | Adds dropdown options         |
+| `<button>`   | Creates a button              |
+
+### **Types of input fields**
+
+| Input type | Purpose                 |
+| ---------- | ----------------------- |
+| `text`     | Enter name              |
+| `password` | Enter password          |
+| `email`    | Enter email             |
+| `number`   | Enter numbers           |
+| `radio`    | Select one option       |
+| `checkbox` | Select multiple options |
+| `date`     | Select a date           |
+| `file`     | Upload a file           |
+| `submit`   | Submit the form         |
+| `reset`    | Clear form values       |
+
+### **Example program**
+
+```
+```
+
+## **3. Important form attributes**
+
+| Attribute     | Purpose                           |
+| ------------- | --------------------------------- |
+| `action`      | Specifies where form data is sent |
+| `method`      | Specifies GET or POST             |
+| `name`        | Gives a name to an input          |
+| `placeholder` | Displays hint text                |
+| `required`    | Makes a field compulsory          |
+| `value`       | Sets the input value              |
+| `maxlength`   | Sets maximum characters           |
+
+### **GET vs POST**
+
+| GET                                | POST                              |
+| ---------------------------------- | --------------------------------- |
+| Sends data through URL parameters  | Sends data in the request body    |
+| Data may appear in browser history | Data does not appear in the URL   |
+| Suitable for retrieving data       | Commonly used for submitting data |
+
+## **4. Difference Between Tables and Forms**
+
+| HTML Tables            | HTML Forms            |
+| ---------------------- | --------------------- |
+| Display data           | Collect data          |
+| Use rows and columns   | Use input fields      |
+| Use `<table>`          | Use `<form>`          |
+| Example: Student marks | Example: Registration |
+
